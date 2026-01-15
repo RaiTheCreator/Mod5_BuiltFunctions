@@ -1,0 +1,121 @@
+/* Universal Font-Family */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+/* Header */
+header {
+    background-color: hsla(30, 10%, 14%, 0.9);
+    color: white;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    z-index: 1000;
+}
+
+header h1 {
+    font-family: Brush Script MT;
+    font-size: 50px;
+    padding-left: 15px;
+    margin: 0;
+}
+
+h2{
+    background-color: hsla(24, 3%, 69%, 0.9);
+    color: rgb(14, 12, 10);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    max-width: 1600px;
+    margin: 0 auto;
+    margin-top: 20px;
+    text-align: right;
+    font-size: 20px;
+    padding: 15px;
+}
+
+
+/* Separator */
+#separate {
+    background-color: #313131; 
+    color: white;              
+    text-align: center;        
+    padding: 10px;                 
+    margin: 0 0 20px 0;
+}
+
+
+/* Table for Prices*/
+.table-container {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    max-width: 1600px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+thead {
+    background: #2e2715;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+    position: relative;
+    z-index: 1;
+}
+
+th {
+    padding: 16px 24px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    color: #ffffff;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+}
+
+tbody tr {
+    border-bottom: 1px solid #f3f4f6;
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+    background-color: #fafafa;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+td {
+    padding: 16px 24px;
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+td:first-child{
+    color: #6b7280;
+    font-weight: 500;
+}
+
+
+/* Footer */
+footer {
+    background-color: #313131;
+    text-align: center;
+    font-size: 14px;
+    color: white;
+    margin-top: 4%;
+    border-top: 3px outset #8a794c;
+    padding-bottom: 20px;
+}
